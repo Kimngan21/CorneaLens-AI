@@ -1,0 +1,196 @@
+{
+  "status": "completed",
+  "configuration": {
+    "seed": 42,
+    "dataset_version": "CornOrb v3",
+    "dataset_doi": "10.5281/zenodo.20542091",
+    "dataset_md5": "983fda79c62fbe54d7fa9e83f440cfee",
+    "data_path": "data/clinical_data_and_labels.csv",
+    "features": [
+      "astigmatism_D",
+      "kmax_D",
+      "pachy_central",
+      "pachy_thinnest",
+      "asphericity_anterior",
+      "asphericity_posterior"
+    ],
+    "logistic": {
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "svm": {
+      "C": 1.0,
+      "kernel": "rbf",
+      "gamma": "scale"
+    },
+    "forest": {
+      "n_estimators": 200,
+      "min_samples_leaf": 2,
+      "n_jobs": 1
+    },
+    "permutation_repeats": 30,
+    "bootstrap_repeats": 1000
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "dataset": {
+    "records": 1454,
+    "patients": 744,
+    "unique_patient_eyes": 1407,
+    "rows_at_repeated_patient_eyes": 93,
+    "exact_duplicates": 0,
+    "kmax_below_10_diopters": 3,
+    "by_label": {
+      "0": 889,
+      "1": 565
+    },
+    "missing_measurements": {
+      "astigmatism_D": 0,
+      "kmax_D": 0,
+      "pachy_central": 0,
+      "pachy_thinnest": 0,
+      "asphericity_anterior": 0,
+      "asphericity_posterior": 0
+    },
+    "thinnest_above_central": 7
+  },
+  "train": {
+    "records": 1163,
+    "patients": 595,
+    "unique_patient_eyes": 1128,
+    "rows_at_repeated_patient_eyes": 69,
+    "exact_duplicates": 0,
+    "kmax_below_10_diopters": 3,
+    "by_label": {
+      "0": 711,
+      "1": 452
+    },
+    "missing_measurements": {
+      "astigmatism_D": 0,
+      "kmax_D": 0,
+      "pachy_central": 0,
+      "pachy_thinnest": 0,
+      "asphericity_anterior": 0,
+      "asphericity_posterior": 0
+    },
+    "thinnest_above_central": 6
+  },
+  "test": {
+    "records": 291,
+    "patients": 149,
+    "unique_patient_eyes": 279,
+    "rows_at_repeated_patient_eyes": 24,
+    "exact_duplicates": 0,
+    "kmax_below_10_diopters": 0,
+    "by_label": {
+      "0": 178,
+      "1": 113
+    },
+    "missing_measurements": {
+      "astigmatism_D": 0,
+      "kmax_D": 0,
+      "pachy_central": 0,
+      "pachy_thinnest": 0,
+      "asphericity_anterior": 0,
+      "asphericity_posterior": 0
+    },
+    "thinnest_above_central": 1
+  },
+  "patient_overlap": 0,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9347079037800687,
+      "balanced_accuracy": 0.915929203539823,
+      "precision": 1.0,
+      "sensitivity": 0.831858407079646,
+      "specificity": 1.0,
+      "f1": 0.9082125603864735,
+      "roc_auc": 0.9862284975638859,
+      "confusion_matrix": [
+        [
+          178,
+          0
+        ],
+        [
+          19,
+          94
+        ]
+      ],
+      "bootstrap": {
+        "valid_replicates": 1000,
+        "roc_auc_95": [
+          0.9656085950073527,
+          0.9985974658869397
+        ],
+        "balanced_accuracy_95": [
+          0.8777757793764988,
+          0.9500103305785124
+        ]
+      }
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9518900343642611,
+      "balanced_accuracy": 0.9380530973451328,
+      "precision": 1.0,
+      "sensitivity": 0.8761061946902655,
+      "specificity": 1.0,
+      "f1": 0.9339622641509434,
+      "roc_auc": 0.9927910907825396,
+      "confusion_matrix": [
+        [
+          178,
+          0
+        ],
+        [
+          14,
+          99
+        ]
+      ],
+      "bootstrap": {
+        "valid_replicates": 1000,
+        "roc_auc_95": [
+          0.9788478822168655,
+          0.9998963249796915
+        ],
+        "balanced_accuracy_95": [
+          0.9038163716814159,
+          0.9669811320754718
+        ]
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.9690721649484536,
+      "balanced_accuracy": 0.9601769911504425,
+      "precision": 1.0,
+      "sensitivity": 0.9203539823008849,
+      "specificity": 1.0,
+      "f1": 0.9585253456221198,
+      "roc_auc": 0.9990553843094363,
+      "confusion_matrix": [
+        [
+          178,
+          0
+        ],
+        [
+          9,
+          104
+        ]
+      ],
+      "bootstrap": {
+        "valid_replicates": 1000,
+        "roc_auc_95": [
+          0.9971253274882851,
+          0.9999484638497302
+        ],
+        "balanced_accuracy_95": [
+          0.9297405876951331,
+          0.9826161278335191
+        ]
+      }
+    }
+  }
+}

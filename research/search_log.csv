@@ -1,0 +1,43 @@
+date,stage,index_or_source,exact_query,identifier,url,decision,access
+2026-12-11,discovery,Web index,keratoconus open tabular dataset morphologic Pentacam normal keratoconus CSV Mendeley Zenodo figshare corneal curvature pachymetry machine learning dataset public supplementary,,,,
+2026-12-11,discovery,Web index,keratoconus classification open data csv keratoconus normal corneal topography dataset GitHub supplementary keratoconus logistic regression SVM random forest,,,,
+2026-12-11,orientation,Web index,PubMed keratoconus machine learning tomography random forest logistic support vector machine patient level external validation systematic review keratoconus detection morphology,,,,
+2026-12-11,discovery,Web index,CornOrb 20542091 Bousseta clinical_data_and_labels CSV patient id diagnosis criteria Orbscan keratoconus CornOrb,,,,
+2026-12-11,orientation,Web index,global consensus keratoconus ectatic diseases posterior elevation thinning Gomes diagnosis PubMed 2015 2026 consensus,,,,
+2026-12-11,orientation,Web index,site:pubmed.ncbi.nlm.nih.gov Smadja Ruiz Hidalgo keratoconus automated decision tree support vector machine topography tomography classification Lavric keratoconus,,,,
+2026-12-11,challenge,Web index,site:pubmed.ncbi.nlm.nih.gov keratoconus SHAP explainable machine learning patient level external validation Kmax BAD-D keratoconus random forest,,,,
+2026-12-11,discovery,Web index,keratoconus public dataset tabular site:data.mendeley.com OR site:figshare.com OR site:physionet.org OR site:kaggle.com keratoconus cornea,,,,
+2026-12-11,challenge,Web index,keratoconus SVM Ruiz Hidalgo Pentacam PMID Lavric machine learning keratoconus logistic regression random forest explainable SHAP PubMed corneal tomography,,,,
+2026-12-11,definition,Web index,Pentacam topometric indices ISV IVA KI BAD-D K1 K2 units keratoconus PMC elevation microns,,,,
+2026-12-11,discovery,Web index,Lazouni CornOrb clinical_data_and_labels.csv mirror github huggingface khdp download 20542091,,,,
+2026-12-11,challenge,Web index,keratoconus explainable SHAP machine learning corneal topography patient keratoconus PubMed SHAP diagnostic classification,,,,
+2026-12-11,discovery,Web index,keratoconus dataset Mendeley Figshare PhysioNet Kaggle keratoconus topographic maps keratoconus data,,,,
+2026-12-11,verification,Web index,"""Machine Learning Algorithms to Detect Subclinical Keratoconus"" systematic review authors studies 34898463",,,,
+2026-12-11,verification,Web index,"""Detection of subclinical keratoconus using an automated decision tree classification"" Smadja 23746611 eyes patients",,,,
+2026-12-11,verification,Web index,"""Evaluation of a Machine-Learning Classifier for Keratoconus Detection"" 27055215 860 eyes results",,,,
+2026-12-11,verification,Web index,"""Validation of an Objective Keratoconus Detection System"" 28368992 sensitivity eyes Ruiz Hidalgo",,,,
+2026-12-11,verification,Web index,"""Machine learning with a reduced dimensionality representation"" 34607273 authors eyes keratoconus",,,,
+2026-12-11,verification,Web index,"""Accuracy of Machine Learning Assisted Detection of Keratoconus"" 35159930 authors number studies pooled sensitivity",,,,
+2026-12-11,challenge,Web index,site:crossref.org OR site:semanticscholar.org OR site:openalex.org keratoconus conventional classification corneal machine learning patient-level external study logistic random forest permutation importance,,,,
+2026-12-11,verification,Web index,site:pubmed.ncbi.nlm.nih.gov/32818085 Evaluating Performance authors Cao keratoconus,,,,
+2026-12-11,verification,Web index,site:pubmed.ncbi.nlm.nih.gov/34607273 reduced dimensionality keratoconus authors DOI eyes,,,,
+2026-12-11,verification,Web index,site:pubmed.ncbi.nlm.nih.gov/40629001 comparative analysis keratoconus author AUC patients,,,,
+2026-12-11,discovery,Web index,site:physionet.org keratoconus Orbscan morphology dataset,,,,
+2026-12-11,discovery,Web index,site:figshare.com keratoconus topographic clinical data dataset eye,,,,
+2026-12-11,discovery,Web index,site:data.mendeley.com corneal refractive parameters with age in patients without corneal diseases Fourier analysis,,,,
+2026-12-11,discovery,Web index,site:kaggle.com keratoconus detection 573 topography maps dataset,,,,
+2026-12-11,verification,Web index,42052214 Qin keratoconus DOI external explainable corneal topography 2026,,,,
+2026-12-11,verification,Web index,10.3390/data11090227 Lazouni authors 2026 cornorb,,,,
+2026-12-11,verification,Web index,Smadja 23746611 DOI 372 eyes keratoconus automated decision tree results,,,,
+2026-12-11,screening,Source verification,,10.1097/ICO.0000000000004170; PMID 42228627,https://pubmed.ncbi.nlm.nih.gov/42228627/,Included,Abstract and metadata
+2026-12-11,screening,Source verification,,10.3390/data11090227,https://www.mdpi.com/2306-5729/11/9/227,Included,Full text
+2026-12-11,screening,Source verification,,10.1016/j.ajo.2013.03.034; PMID 23746611,https://pubmed.ncbi.nlm.nih.gov/23746611/,Included,Abstract and metadata
+2026-12-11,screening,Source verification,,10.1097/ICO.0000000000000834; PMID 27055215,https://researchportal.vub.be/en/publications/evaluation-of-a-machine-learning-classifier-for-keratoconus-detec/,Included,Institutional abstract
+2026-12-11,screening,Source verification,,PMID 28368992,https://pubmed.ncbi.nlm.nih.gov/28368992/,Included,Abstract and metadata
+2026-12-11,screening,Source verification,,10.1167/tvst.9.2.24; PMID 32818085,https://pubmed.ncbi.nlm.nih.gov/32818085/,Included,Abstract and metadata
+2026-12-11,screening,Source verification,,10.1016/j.compbiomed.2021.104884; PMID 34607273,https://pubmed.ncbi.nlm.nih.gov/34607273/,Included,Indexed abstract and metadata
+2026-12-11,screening,Source verification,,10.3390/jcm11030478; PMID 35159930,https://pmc.ncbi.nlm.nih.gov/articles/PMC8836961/,Included,Full-text passages and abstract
+2026-12-11,screening,Source verification,,10.1080/08820538.2021.1896752; PMID 33734947,https://pubmed.ncbi.nlm.nih.gov/33734947/,Included,Abstract and metadata
+2026-12-11,screening,Source verification,,10.3389/frai.2026.1713747; PMID 42052214,https://pubmed.ncbi.nlm.nih.gov/42052214/,Included,Abstract and metadata
+2026-12-11,screening,PubMed,,PMID 41021086,https://pubmed.ncbi.nlm.nih.gov/41021086/,Excluded: image-only Transformer; closer explanation counterexample retained,Abstract
+2026-12-11,screening,PubMed,,PMID 38300179,https://pubmed.ncbi.nlm.nih.gov/38300179/,Excluded: deep learning review outside primary tabular scope,Abstract

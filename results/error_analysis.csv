@@ -1,0 +1,43 @@
+source_row,model,actual,predicted,score,score_type,error
+951,Logistic Regression,1,0,-0.6839486877021508,decision_function,false_negative
+961,Logistic Regression,1,0,-0.9152231987610231,decision_function,false_negative
+990,Logistic Regression,1,0,-1.2128685453633323,decision_function,false_negative
+1023,Logistic Regression,1,0,-0.3895192220261053,decision_function,false_negative
+1027,Logistic Regression,1,0,-0.7305644713229802,decision_function,false_negative
+1059,Logistic Regression,1,0,-0.9539300361835681,decision_function,false_negative
+1070,Logistic Regression,1,0,-0.6442550309907353,decision_function,false_negative
+1095,Logistic Regression,1,0,-0.5281073848024334,decision_function,false_negative
+1142,Logistic Regression,1,0,-6.570429330693116,decision_function,false_negative
+1155,Logistic Regression,1,0,-1.8954599610873621,decision_function,false_negative
+1190,Logistic Regression,1,0,-0.9002708837799669,decision_function,false_negative
+1191,Logistic Regression,1,0,-0.9558202259778541,decision_function,false_negative
+1202,Logistic Regression,1,0,-0.43177565815203783,decision_function,false_negative
+1318,Logistic Regression,1,0,-3.179880949729313,decision_function,false_negative
+1340,Logistic Regression,1,0,-2.049602846115237,decision_function,false_negative
+1344,Logistic Regression,1,0,-1.9313936385099157,decision_function,false_negative
+1408,Logistic Regression,1,0,-1.822166609353599,decision_function,false_negative
+1425,Logistic Regression,1,0,-2.4631895586116466,decision_function,false_negative
+1448,Logistic Regression,1,0,-1.7901531092173666,decision_function,false_negative
+951,Support Vector Machine,1,0,-0.5053795110945052,decision_function,false_negative
+961,Support Vector Machine,1,0,-0.7585917033632859,decision_function,false_negative
+1059,Support Vector Machine,1,0,-0.8500663964528965,decision_function,false_negative
+1095,Support Vector Machine,1,0,-0.08950655649411204,decision_function,false_negative
+1152,Support Vector Machine,1,0,-0.6575546423148952,decision_function,false_negative
+1155,Support Vector Machine,1,0,-1.1896044856159451,decision_function,false_negative
+1190,Support Vector Machine,1,0,-0.2946454025451059,decision_function,false_negative
+1191,Support Vector Machine,1,0,-0.3209551203080337,decision_function,false_negative
+1202,Support Vector Machine,1,0,-0.29294838822539765,decision_function,false_negative
+1318,Support Vector Machine,1,0,-0.8120906800990964,decision_function,false_negative
+1340,Support Vector Machine,1,0,-0.5228072792143417,decision_function,false_negative
+1344,Support Vector Machine,1,0,-0.3428709037523993,decision_function,false_negative
+1425,Support Vector Machine,1,0,-1.4196857665577138,decision_function,false_negative
+1448,Support Vector Machine,1,0,-0.8955793831836085,decision_function,false_negative
+951,Random Forest,1,0,0.39470833333333355,positive_class_leaf_fraction_score,false_negative
+961,Random Forest,1,0,0.18670833333333334,positive_class_leaf_fraction_score,false_negative
+1059,Random Forest,1,0,0.21533333333333335,positive_class_leaf_fraction_score,false_negative
+1152,Random Forest,1,0,0.4583571428571428,positive_class_leaf_fraction_score,false_negative
+1155,Random Forest,1,0,0.15304166666666666,positive_class_leaf_fraction_score,false_negative
+1318,Random Forest,1,0,0.43524999999999997,positive_class_leaf_fraction_score,false_negative
+1340,Random Forest,1,0,0.3532440476190476,positive_class_leaf_fraction_score,false_negative
+1425,Random Forest,1,0,0.11625,positive_class_leaf_fraction_score,false_negative
+1448,Random Forest,1,0,0.128,positive_class_leaf_fraction_score,false_negative

@@ -1,0 +1,17 @@
+test_id,test,purpose,expected
+T01,test_invalid_fields[label-3-binary],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T02,test_invalid_fields[patient_code--Patient codes],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T03,test_invalid_fields[kmax_D-invalid-Unable to parse],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T04,test_invalid_fields[eye-OU-laterality],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T05,test_invalid_fields[kmax_D--1-Nonpositive],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T06,test_invalid_fields[pachy_central-inf-Infinite],"Reject invalid labels, patient codes, nonnumeric, nonpositive or infinite measurements, and invalid laterality",pass
+T07,test_missing_columns_and_measurements,Require the defined schema and preserve missing values for training-only imputation,pass
+T08,test_duplicates_and_repeated_exams,Reject exact duplicates and conflicting labels; permit coherent repeated examinations,pass
+T09,test_partitions_and_feature_allowlist,"Enforce patient-level train/test and fold separation, and exclude labels from features",pass
+T10,test_training_scores_explanations_and_serialization,"Train and serialize three models, verify imputer, scores, dimensions, and logistic contribution",pass
+T11,test_metrics_and_bootstrap,"Match known confusion metrics and AUC, validate finite bounds and patient-resample counts",pass
+T12,test_cornorb_loading_and_results,"Check pinned clinical CSV, test ordering and label alignment, and saved AUC and confusion counts",pass
+T13,test_dashboard_pages[Research overview],Load and interact with the selected Streamlit section using saved study artifacts,pass
+T14,test_dashboard_pages[Dataset explorer],Load and interact with the selected Streamlit section using saved study artifacts,pass
+T15,test_dashboard_pages[Model comparison],Load and interact with the selected Streamlit section using saved study artifacts,pass
+T16,test_dashboard_pages[Prediction demo],Load and interact with the selected Streamlit section using saved study artifacts,pass

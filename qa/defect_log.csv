@@ -1,0 +1,4 @@
+id,observed,impact,resolution,status
+D01,Initial run could not create its staged results subdirectory,Experiment stopped before writing outputs,Create figure directory with parent directories and rerun,Resolved
+D02,ConfusionMatrixDisplay attempted to use a JSON-compatible list as a NumPy array,Experiment stopped during figure generation,Convert the list to an array at the plotting boundary and rerun,Resolved
+D03,Automatic ROC legend rounded distinct AUC values to 0.99 and 1.00,Figure obscured differences and suggested a perfect score,Format AUC to four decimal places and regenerate,Resolved

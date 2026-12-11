@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "dataset_version": "CornOrb v3",
+  "dataset_doi": "10.5281/zenodo.20542091",
+  "dataset_md5": "983fda79c62fbe54d7fa9e83f440cfee",
+  "data_path": "data/clinical_data_and_labels.csv",
+  "features": ["astigmatism_D", "kmax_D", "pachy_central", "pachy_thinnest", "asphericity_anterior", "asphericity_posterior"],
+  "logistic": {"C": 1.0, "max_iter": 1000},
+  "svm": {"C": 1.0, "kernel": "rbf", "gamma": "scale"},
+  "forest": {"n_estimators": 200, "min_samples_leaf": 2, "n_jobs": 1},
+  "permutation_repeats": 30,
+  "bootstrap_repeats": 1000
+}

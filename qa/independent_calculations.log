@@ -1,0 +1,6 @@
+Independent computations using the Python standard library.
+Publisher CSV: 1454 records, 1407 unique patient-eye pairs, 744 unique patient codes.
+Partition: 595 train and 149 test patients, with no shared patient code.
+Logistic Regression: matched all metrics and test labels; pairwise ROC-AUC=0.986228498; FN=19, FP=0.
+Support Vector Machine: matched all metrics and test labels; pairwise ROC-AUC=0.992791091; FN=14, FP=0.
+Random Forest: matched all metrics and test labels; pairwise ROC-AUC=0.999055384; FN=9, FP=0.

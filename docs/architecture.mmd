@@ -1,0 +1,11 @@
+flowchart TD
+    File["CornOrb v3 CSV"] --> Verify["Checksum and schema"]
+    Verify --> Split["Audit patient partition"]
+    Split --> Dev["Training data"]
+    Split --> Test["Held-out data"]
+    Dev --> EDA["Exploration"]
+    Dev --> Pipeline["Fit preprocessing and three classifiers"]
+    Pipeline --> Evaluate["Metrics and interpretation"]
+    Test --> Evaluate
+    EDA --> Dashboard["Streamlit research dashboard"]
+    Evaluate --> Dashboard

@@ -1,0 +1,4 @@
+INFO Verified CornOrb v3 | train=1163 | test=291
+INFO Logistic Regression | AUC 0.986228 | confusion [[178, 0], [19, 94]]
+INFO Support Vector Machine | AUC 0.992791 | confusion [[178, 0], [14, 99]]
+INFO Random Forest | AUC 0.999055 | confusion [[178, 0], [9, 104]]

@@ -1,0 +1,5 @@
+candidate,evidence,numerical_scope,actual_personal_role,approval_status
+Compare three classical models,configs/experiment.json and results/metrics.json,three models and 149 held-out patients,Unconfirmed,Pending candidate confirmation
+Audit patient-level data separation,results/metrics.json and tests/test_pipeline.py,595 train and 149 test patients with zero overlap,Unconfirmed,Pending candidate confirmation
+Inspect permutation feature importance,results/feature_importance.csv,largest mean AUC drop for thinnest pachymetry across three models,Unconfirmed,Pending candidate confirmation
+Build or test research dashboard,app.py and qa/test_results.csv,four dashboard views,Unconfirmed,Pending candidate confirmation

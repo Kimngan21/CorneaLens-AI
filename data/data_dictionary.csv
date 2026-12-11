@@ -1,0 +1,18 @@
+field,csv_header,unit,description,use
+patient_code,patient_code,pseudonymized string,Publisher patient grouping code,group only
+eye,eye,OD or OS,Right or left eye,quality audit
+age,age_years,years,Age at examination,excluded demographic
+sex,gender,categorical,Sex recorded by source,excluded demographic
+astigmatism_D,astig_value_D,diopters,Corneal cylinder value as released,primary
+astigmatism_axis,astig_axis_deg,degrees,Cylinder axis,excluded circular feature
+kmax_D,kmax_value_D,diopters,Maximum keratometric power,primary
+kmax_axis,kmax_axis_deg,degrees,Axis corresponding to Kmax,excluded circular feature
+pachy_central,pachy_central_um,µm,Central corneal thickness,primary
+pachy_thinnest,pachy_thinnest_um,µm,Thinnest corneal thickness,primary
+pachy_thinnest_x,pachy_thinnest_x,mm,X coordinate of thinnest point,excluded coordinate
+pachy_thinnest_y,pachy_thinnest_y,mm,Y coordinate of thinnest point,excluded coordinate
+asphericity_anterior,asphericity_anterior,unitless,Anterior corneal asphericity,primary
+asphericity_posterior,asphericity_posterior,unitless,Posterior corneal asphericity,primary
+label,label,binary,0 clinically normal and 1 keratoconus,target
+split_80_20,split_80_20,train or test,Publisher patient-disjoint partition,partition only
+fold,fold,integer 1 to 5,Publisher group folds with test values intentionally unassigned,validation only

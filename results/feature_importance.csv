@@ -1,0 +1,25 @@
+model,feature,method,value,permutation_sd
+Logistic Regression,astigmatism_D,permutation_auc_drop,0.06381127572834847,0.009793371909586056
+Logistic Regression,kmax_D,permutation_auc_drop,0.04242153060886283,0.007318109389078855
+Logistic Regression,pachy_central,permutation_auc_drop,0.025675317357727618,0.006460809919581002
+Logistic Regression,pachy_thinnest,permutation_auc_drop,0.21964800636372678,0.021643605667066544
+Logistic Regression,asphericity_anterior,permutation_auc_drop,0.02102184216631866,0.005609495591043337
+Logistic Regression,asphericity_posterior,permutation_auc_drop,0.005687580789499857,0.0019402478414286366
+Support Vector Machine,astigmatism_D,permutation_auc_drop,0.026240429551556182,0.0054705207981703115
+Support Vector Machine,kmax_D,permutation_auc_drop,0.03184349209505823,0.007020961917226716
+Support Vector Machine,pachy_central,permutation_auc_drop,0.014179178681515414,0.004038821484885301
+Support Vector Machine,pachy_thinnest,permutation_auc_drop,0.1710467004739651,0.020179727270757158
+Support Vector Machine,asphericity_anterior,permutation_auc_drop,0.01053660800106067,0.0029715105194571363
+Support Vector Machine,asphericity_posterior,permutation_auc_drop,0.018756421729475375,0.005044100117617242
+Random Forest,astigmatism_D,permutation_auc_drop,0.026735938483974767,0.004691023406833911
+Random Forest,kmax_D,permutation_auc_drop,0.021444433396307794,0.005245991663315225
+Random Forest,pachy_central,permutation_auc_drop,0.0014674687613934682,0.000848647801458671
+Random Forest,pachy_thinnest,permutation_auc_drop,0.03343608100493862,0.006211924571825099
+Random Forest,asphericity_anterior,permutation_auc_drop,0.010550694375393698,0.0028216072386171407
+Random Forest,asphericity_posterior,permutation_auc_drop,0.004993205395910065,0.0019943297607128633
+Logistic Regression,astigmatism_D,standardized_coefficient,-2.064001521967736,
+Logistic Regression,kmax_D,standardized_coefficient,1.5807349620073614,
+Logistic Regression,pachy_central,standardized_coefficient,1.6087740243945257,
+Logistic Regression,pachy_thinnest,standardized_coefficient,-3.5473161317371074,
+Logistic Regression,asphericity_anterior,standardized_coefficient,-1.0009735748363595,
+Logistic Regression,asphericity_posterior,standardized_coefficient,-0.5286977082760168,

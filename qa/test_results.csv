@@ -1,0 +1,17 @@
+test_id,test,actual,duration_seconds
+T01,test_invalid_fields[label-3-binary],pass,0.006
+T02,test_invalid_fields[patient_code--Patient codes],pass,0.002
+T03,test_invalid_fields[kmax_D-invalid-Unable to parse],pass,0.003
+T04,test_invalid_fields[eye-OU-laterality],pass,0.002
+T05,test_invalid_fields[kmax_D--1-Nonpositive],pass,0.003
+T06,test_invalid_fields[pachy_central-inf-Infinite],pass,0.003
+T07,test_missing_columns_and_measurements,pass,0.004
+T08,test_duplicates_and_repeated_exams,pass,0.008
+T09,test_partitions_and_feature_allowlist,pass,0.004
+T10,test_training_scores_explanations_and_serialization,pass,0.258
+T11,test_metrics_and_bootstrap,pass,0.025
+T12,test_cornorb_loading_and_results,pass,0.023
+T13,test_dashboard_pages[Research overview],pass,0.316
+T14,test_dashboard_pages[Dataset explorer],pass,0.792
+T15,test_dashboard_pages[Model comparison],pass,0.490
+T16,test_dashboard_pages[Prediction demo],pass,0.278
